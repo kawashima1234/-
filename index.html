@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>焼肉クイーン公式サイト</title>
+<meta name="claude:search" content="架空の焼肉チェーン「焼肉クイーン」の企業サイト。メガメニューから、メニュー、期間限定、全店舗の地図、営業時間、会社概要、よくある質問、お問い合わせ、新卒・中途の採用情報の各ページへ移動できる。トップには焼き網のイラストとおすすめのカルーセル、黒地に文字が左からフェードインする演出がある。授業課題の飲食店ホームページ。">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -34,13 +36,100 @@ h3{font-size:19px;font-weight:700}
 header{background:var(--paper);border-bottom:1px solid var(--rule);z-index:20}
 .nav{display:flex;align-items:center;gap:16px;max-width:1240px;margin:auto;padding:6px max(5vw,16px)}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:none;min-height:48px}
-.logo b{font-size:19px;font-weight:900;line-height:1.1;display:block}
-.logo i{display:block;font:500 11px/1.3 Unbounded,sans-serif;font-style:normal;color:var(--mute)}
-.links{display:flex;gap:2px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
-.links a{flex:none;display:flex;align-items:center;padding:0 12px;min-height:44px;text-decoration:none;color:var(--ink);font-size:15px;font-weight:500;border-radius:10px}
-.links a:hover{background:var(--steel)}
-.links a[aria-current]{color:var(--red);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
-.links a.cta{background:var(--red);color:#fff;font-weight:700;margin-left:6px;text-decoration:none}
+.logo img{display:block;height:52px;width:auto}
+@media (max-width:600px){.logo img{height:38px}}
+.flogo{display:block;width:min(260px,70%);height:auto;filter:invert(1)}
+header{position:relative}
+.mnav{display:flex;align-items:center;gap:2px;margin-left:auto}
+.mt{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;border:0;background:none;color:var(--ink);font-family:inherit;font-size:15px;font-weight:500;border-radius:10px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.mt:hover,.mi.open>.mt{background:var(--steel)}
+.mt svg{transition:transform .2s}
+.mi.open>.mt svg{transform:rotate(180deg)}
+.mt[aria-current]{color:var(--red);font-weight:700}
+.mt.cta{background:var(--red);color:#fff;font-weight:700;margin-left:6px}
+.mt.cta:hover,.mi.open>.mt.cta{background:#8f0e21}
+.mbtn{display:none}
+.mp{display:none;position:absolute;left:0;right:0;top:100%;background:var(--paper);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);box-shadow:0 18px 30px rgba(35,28,28,.12);padding:28px max(5vw,16px) 32px}
+.mi.open>.mp{display:block}
+.mpi{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:32px;align-items:start}
+.mph h2{font-size:26px}
+.mph p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.mpl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mpl a{display:block;padding:20px;border-radius:16px;background:var(--steel);text-decoration:none;color:var(--ink)}
+.mpl a b{display:block;font-size:19px;color:var(--red)}
+.mpl a span{color:var(--mute);font-size:15px}
+.mpl a:hover{outline:2px solid var(--ink)}
+.mpl.big{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mpl.big a{background:var(--red);color:#fff;padding:28px;min-height:150px}
+.mpl.big a b{color:#fff;font-size:24px;font-weight:900}
+.mpl.big a span{color:#fff}
+.mpl.big a:hover{background:#8f0e21;outline:0}
+.mp .more{grid-column:2;margin-top:-16px;font-weight:500}
+@media(hover:hover) and (min-width:900px){.mi:hover>.mp{display:block}}
+@media(max-width:899px){.mbtn{display:inline-flex;margin-left:auto;border:1px solid var(--rule)}.mnav{display:none;position:absolute;left:0;right:0;top:100%;z-index:30;background:var(--paper);flex-direction:column;align-items:stretch;padding:8px max(5vw,16px) 20px;border-bottom:1px solid var(--rule);box-shadow:0 18px 30px rgba(35,28,28,.12)}header.open .mnav{display:flex}.mnav .mt{justify-content:space-between;width:100%;font-size:17px;min-height:52px}.mt.cta{margin:8px 0 0}.mp{position:static;box-shadow:none;border:0;padding:4px 0 12px}.mpi{grid-template-columns:minmax(0,1fr);gap:0}.mph{display:none}.mpl,.mpl.big{grid-template-columns:minmax(0,1fr);gap:8px}.mpl a,.mpl.big a{padding:14px 16px;min-height:0}.mpl.big a b{font-size:19px}.mp .more{grid-column:auto;margin:10px 0 0}}
+.car .sh{align-items:center}
+.cnav{display:flex;gap:10px}
+.cnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--ink);background:var(--paper);color:var(--ink);font-size:22px;line-height:1;cursor:pointer}
+.cnav button:hover{background:var(--ink);color:#fff}
+.track{display:grid;grid-auto-flow:column;grid-auto-columns:100%;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:24px;scroll-behavior:smooth}
+.track::-webkit-scrollbar{display:none}
+.sl{scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:24px;min-height:360px;padding:clamp(24px,4vw,52px);border-radius:24px;background:var(--red);color:#fff}
+.sl.k{background:var(--ink)}
+.sl.s{background:var(--steel);color:var(--ink)}
+.sl h3{font-size:clamp(26px,3vw,40px);font-weight:900;margin:14px 0 8px;line-height:1.15}
+.sl p{margin:0 0 14px;max-width:30em;font-size:17px}
+.sl .pr{text-align:left;font-size:28px;display:block}
+.sl .st{background:var(--paper);color:var(--ink);padding:6px 14px;border-radius:999px}
+.sl.s .st{background:var(--ink);color:#fff}
+.sl .btn{margin-top:18px}
+.sl .art{width:100%;max-height:320px;display:block}
+.dots{display:flex;justify-content:center;gap:4px;margin-top:14px}
+.dots button{width:32px;height:32px;border:0;background:none;cursor:pointer;display:grid;place-items:center;padding:0}
+.dots button::after{content:"";width:10px;height:10px;border-radius:50%;background:#b9bdbd}
+.dots button[aria-current]::after{background:var(--red);width:26px;border-radius:5px}
+.story{position:relative;overflow:hidden;background:#0d0a0a;color:#fff}
+.sbg{position:absolute;inset:0;width:100%;height:100%;opacity:.22}
+.story .wrap{position:relative}
+.story h2{font-size:clamp(34px,5.6vw,76px);line-height:1.1;font-weight:900;letter-spacing:-.02em;max-width:12em}
+.sblk{max-width:32em;margin-top:clamp(56px,9vw,128px)}
+.sblk:nth-of-type(2){margin-left:8vw}
+.sblk:nth-of-type(3){margin-left:16vw}
+.sblk h3{font-size:clamp(22px,2.6vw,32px);font-weight:900}
+.sblk p{margin:10px 0 0;color:#ddd5d2;font-size:17px}
+.story .btn{margin-top:clamp(48px,7vw,96px);color:#fff}
+.js .rv{opacity:0;transform:translateX(-90px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.faq details{border-top:1px solid var(--rule)}
+.faq details:last-child{border-bottom:1px solid var(--rule)}
+.faq summary{list-style:none;display:grid;grid-template-columns:2em minmax(0,1fr) 28px;gap:8px;align-items:center;min-height:60px;padding:10px 0;font-size:17px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q";font:800 20px Unbounded,sans-serif;color:var(--red)}
+.faq summary::after{content:"";width:14px;height:14px;justify-self:center;border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(45deg) translateY(-3px);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(-135deg) translateY(-3px)}
+.faq .ans{display:grid;grid-template-columns:2em minmax(0,1fr) 28px;gap:8px;padding:0 0 18px}
+.faq .ans::before{content:"A";font:800 20px Unbounded,sans-serif;color:var(--mute)}
+.faq .ans p{margin:0;color:var(--ink)}
+.cg{display:grid;grid-template-columns:minmax(0,640px) minmax(0,1fr);gap:56px;align-items:start}
+.fld{margin-bottom:24px}
+.fld label{display:flex;align-items:center;gap:10px;font-weight:700;margin-bottom:8px}
+.req{font-size:12px;font-weight:700;color:#fff;background:var(--red);border-radius:4px;padding:1px 7px}
+.fld select,.fld input,.fld textarea{width:100%}
+textarea{font-family:inherit;font-size:16px;line-height:1.7;padding:12px 14px;border-radius:12px;border:1px solid #9fa4a4;background:var(--paper);color:var(--ink);resize:vertical}
+.fld [aria-invalid=true]{border-color:var(--red);border-width:2px}
+.cntr{text-align:right;font-size:14px;color:var(--mute);margin-top:6px}
+.cntr.over{color:var(--red);font-weight:700}
+.err{margin:6px 0 0;color:var(--red);font-size:14px;font-weight:700}
+.err:empty{display:none}
+.steps{display:flex;gap:8px;list-style:none;padding:0;margin:0 0 28px}
+.steps li{flex:1;text-align:center;padding:10px 6px;border-radius:10px;background:var(--steel);font-weight:700;color:var(--mute);font-size:15px}
+.steps li[aria-current]{background:var(--ink);color:#fff}
+.conf{margin:0 0 24px;display:grid;grid-template-columns:9em minmax(0,1fr);border-top:1px solid var(--rule)}
+.conf dt,.conf dd{margin:0;padding:14px 0;border-bottom:1px solid var(--rule)}
+.conf dt{color:var(--mute)}
+.conf dd{white-space:pre-wrap;overflow-wrap:anywhere}
+.aside{background:var(--steel);border-radius:20px;padding:26px}
+.aside h3{margin-bottom:8px}
+.aside p{margin:0 0 14px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-family:inherit;font-weight:700;font-size:16px;line-height:1;text-decoration:none;border:2px solid currentColor;background:none;color:inherit;cursor:pointer}
 .btn.fill{background:var(--red);border-color:var(--red);color:#fff}
 .btn.sm{min-height:44px;padding:0 16px;font-size:15px}
@@ -212,20 +301,29 @@ footer a{color:#fff}
 @media(min-width:900px){header{position:sticky;top:0}html{scroll-padding-top:72px}}
 @media(max-width:1060px){.cols4,.ben{grid-template-columns:repeat(2,minmax(0,1fr))}.co,.mapg,.nw{grid-template-columns:minmax(0,1fr)}.fig{min-height:520px}}
 @media(max-width:899px){.hg{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "p" "c"}.hp{margin:16px calc(-1*max(5vw,16px)) 0 0}.hc{padding-top:8px}.ml{grid-template-columns:minmax(0,1fr)}.fg{grid-template-columns:repeat(2,minmax(0,1fr))}.sp2{grid-template-columns:repeat(2,minmax(0,1fr))}.sp2 div:nth-child(3){border-left:0}.sp2 div:nth-child(n+3){border-top:1px solid var(--rule)}}
-@media(max-width:760px){.lr{grid-template-columns:minmax(0,1fr)}.la{align-items:start;flex-direction:row;flex-wrap:wrap}.rc,.pt,.route{grid-template-columns:minmax(0,1fr)}.route div+div::before{left:50%;top:-24px;width:3px;height:24px}.nav{flex-wrap:wrap;gap:0}.links{margin-left:0;width:100%}.fig{min-height:430px}.grp{grid-template-columns:minmax(0,1fr);gap:6px}}
+@media(max-width:760px){.lr{grid-template-columns:minmax(0,1fr)}.la{align-items:start;flex-direction:row;flex-wrap:wrap}.rc,.pt,.route{grid-template-columns:minmax(0,1fr)}.route div+div::before{left:50%;top:-24px;width:3px;height:24px}.fig{min-height:430px}.grp{grid-template-columns:minmax(0,1fr);gap:6px}}
 @media(max-width:600px){.lbl{display:none}.fig{min-height:0;aspect-ratio:1/1.02}.cols4,.ben,.fg{grid-template-columns:minmax(0,1fr)}.news a{grid-template-columns:auto minmax(0,1fr)}.news a b{grid-column:1/-1}table{font-size:14px}th,td{padding:8px 6px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);font:400 14px "Zen Kaku Gothic New",sans-serif;text-align:left}td.c{text-align:right}.bar{grid-template-columns:minmax(0,1fr) max-content}.bar div{grid-column:1/-1;grid-row:2}.sp2{grid-template-columns:minmax(0,1fr)}.sp2 div{border-left:0;border-top:1px solid var(--rule)}.sp2 div:first-child{border-top:0}}
-@media(prefers-reduced-motion:reduce){.sp{animation:none;opacity:0}}
+@media(max-width:899px){.cg{grid-template-columns:minmax(0,1fr);gap:32px}.sblk:nth-of-type(2),.sblk:nth-of-type(3){margin-left:0}}
+@media(max-width:700px){.sl{grid-template-columns:minmax(0,1fr);min-height:0}.sl .art{order:-1;max-height:190px}.conf{grid-template-columns:minmax(0,1fr)}.conf dt{border-bottom:0;padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){.sp{animation:none;opacity:0}.js .rv{opacity:1;transform:none;transition:none}.track{scroll-behavior:auto}.mt svg,.faq summary::after{transition:none}}
 </style>
 </head>
 <body>
-<header>
+<header id="hdr">
   <nav class="nav" aria-label="メインメニュー">
-    <a class="logo" href="#top">
-      <svg width="38" height="38" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#b3122a"/><path d="M8 24 10 12l5 6 3-8 3 8 5-6 2 12z" fill="#fff"/><rect x="8" y="25.5" width="20" height="2.5" rx="1.2" fill="#e8620c"/></svg>
-      <span><b>焼肉クイーン</b><i>Yakiniku Queen</i></span>
-    </a>
-    <div class="links">
-      <a href="#menu" data-p="menu">メニュー</a><a href="#stores" data-p="stores">店舗一覧</a><a href="#info" data-p="info">店舗情報</a><a href="#hours" data-p="hours">営業時間</a><a href="#company" data-p="company">会社概要</a><a class="cta" href="#recruit" data-p="recruit">採用情報</a>
+    <a class="logo" href="#top"><img src="assets/logo-crown-web.png" width="800" height="270" alt="焼肉クイーン YAKINIKU QUEEN"></a>
+    <button class="mt mbtn" id="mbtn" type="button" aria-expanded="false" aria-controls="mnav">ページ一覧<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    <div class="mnav" id="mnav">
+      <div class="mi"><button class="mt" type="button" data-g="menu" aria-expanded="false" aria-controls="mp-menu">メニュー<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+        <div class="mp" id="mp-menu"><div class="mpi"><div class="mph"><h2>メニュー</h2><p>価格はすべて税込です。</p></div><div class="mpl"><a href="#grand"><b>グランドメニュー</b><span>タン・カルビからご飯・ドリンクまで21品</span></a><a href="#limited"><b>期間限定メニュー</b><span>提供開始日と提供店舗</span></a></div></div></div></div>
+      <div class="mi"><button class="mt" type="button" data-g="store" aria-expanded="false" aria-controls="mp-store">店舗<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+        <div class="mp" id="mp-store"><div class="mpi"><div class="mph"><h2>店舗</h2><p>首都圏20店舗のご案内です。</p></div><div class="mpl"><a href="#info"><b>店舗情報（地図）</b><span>全店を一つの地図で。ピンで詳細を表示</span></a><a href="#stores"><b>店舗一覧</b><span>全20店舗と期間限定の対応表</span></a><a href="#hours"><b>営業時間</b><span>平日・土日祝・ラストオーダー</span></a></div></div></div></div>
+      <div class="mi"><button class="mt" type="button" data-g="company" aria-expanded="false" aria-controls="mp-company">会社情報<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+        <div class="mp" id="mp-company"><div class="mpi"><div class="mph"><h2>会社情報</h2><p>焼肉クイーンについて。</p></div><div class="mpl"><a href="#overview"><b>会社概要</b><span>創業・資本金・従業員数など</span></a><a href="#philosophy"><b>企業理念</b><span>一枚の肉に、正直であること</span></a><a href="#partners"><b>お取引先様へ</b><span>納品と購買部の窓口</span></a></div></div></div></div>
+      <a class="mt" href="#faq" data-g="faq">よくある質問</a>
+      <a class="mt" href="#contact" data-g="contact">お問い合わせ</a>
+      <div class="mi"><button class="mt cta" type="button" data-g="recruit" aria-expanded="false" aria-controls="mp-recruit">採用情報<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+        <div class="mp" id="mp-recruit"><div class="mpi"><div class="mph"><h2>採用情報</h2><p>店舗、工場、本社で一緒に働く仲間を募集しています。</p></div><div class="mpl big"><a href="#newgrad"><b>新卒採用情報</b><span>2028年度。店長候補・商品開発・製造・本社スタッフ</span></a><a href="#career"><b>中途採用情報</b><span>店長・副店長、調理スタッフ、食肉加工スタッフ</span></a></div><a class="more" href="#recruit">採用情報のトップ（給与・福利厚生・アルバイト）</a></div></div></div>
     </div>
   </nav>
 </header>
@@ -285,10 +383,32 @@ footer a{color:#fff}
   </div>
 </section>
 
-<section class="band" aria-labelledby="h-lim">
+<section class="band car" aria-roledescription="carousel" aria-labelledby="h-car">
   <div class="wrap">
-    <div class="sh"><h2 id="h-lim">期間限定メニュー</h2><a href="#limited">提供店舗と期間を見る</a></div>
-    <div class="cols4" id="topLim"></div>
+    <div class="sh"><h2 id="h-car">おすすめ・期間限定</h2><div class="cnav"><button type="button" id="cprev" aria-label="前のスライド">‹</button><button type="button" id="cnext" aria-label="次のスライド">›</button></div></div>
+    <div class="track" id="track" tabindex="0" aria-label="スライド。左右の矢印キーで切り替え"></div>
+    <div class="dots" id="dots" role="group" aria-label="スライドを選ぶ"></div>
+  </div>
+</section>
+
+<section class="band story" aria-labelledby="h-story">
+  <svg class="sbg" viewBox="0 0 1000 640" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+    <defs><linearGradient id="sfade" x1="0" x2="1"><stop offset="0" stop-color="#0d0a0a" stop-opacity=".9"/><stop offset=".55" stop-color="#0d0a0a" stop-opacity=".2"/><stop offset="1" stop-color="#0d0a0a" stop-opacity="0"/></linearGradient></defs>
+    <circle cx="760" cy="330" r="330" fill="url(#stl)"/>
+    <circle cx="760" cy="330" r="300" fill="url(#em)"/>
+    <circle cx="760" cy="330" r="300" fill="url(#net)"/>
+    <use href="#kal" transform="translate(660 230) rotate(-16) scale(1.8)"/>
+    <use href="#ros" transform="translate(880 250) rotate(18) scale(1.6)"/>
+    <use href="#tan" transform="translate(640 450) scale(1.6)"/>
+    <use href="#har" transform="translate(860 470) rotate(-30) scale(1.6)"/>
+    <rect width="1000" height="640" fill="url(#sfade)"/>
+  </svg>
+  <div class="wrap">
+    <h2 id="h-story" class="rv">感動の焼肉体験を、あなたに。</h2>
+    <div class="sblk rv"><h3>肉は、毎朝その日の分だけ。</h3><p>横浜工場で毎朝切り出し、その日のうちに20の店舗へ届けます。切り置きはしません。</p></div>
+    <div class="sblk rv"><h3>タレは、自分たちの工場で。</h3><p>醤油ベースの甘ダレと、にんにく味噌ダレ。どちらも横浜工場で毎日仕込んでいます。</p></div>
+    <div class="sblk rv"><h3>焼き加減まで、ご案内します。</h3><p>タンはさっと、ハラミはじっくり。部位ごとのおいしい焼き方を、スタッフがお伝えします。</p></div>
+    <a class="btn rv" href="#philosophy">企業理念を読む</a>
   </div>
 </section>
 
@@ -505,15 +625,71 @@ footer a{color:#fff}
   </div>
 </section>
 </div>
+
+<!-- ===== よくある質問 ===== -->
+<div class="page" data-p="faq">
+<section class="band phd">
+  <div class="wrap"><h1>よくある質問</h1><p class="lead">質問を選ぶと答えが開きます。解決しないときは<a href="#contact">お問い合わせ</a>からご連絡ください。</p></div>
+</section>
+<section class="band" aria-label="質問と答え">
+  <div class="wrap" style="max-width:900px">
+    <div class="tools"><div class="chips" id="fcats" role="group" aria-label="質問の種類"></div></div>
+    <div class="faq" id="faqList"></div>
+  </div>
+</section>
+</div>
+
+<!-- ===== お問い合わせ ===== -->
+<div class="page" data-p="contact">
+<section class="band phd">
+  <div class="wrap"><h1>お問い合わせ</h1><p class="lead">ご用件、メールアドレス、お問い合わせ内容（200文字以内）を入力してください。</p></div>
+</section>
+<section class="band" aria-label="お問い合わせフォーム">
+  <div class="wrap cg">
+    <div>
+      <ol class="steps" id="steps"><li aria-current="step">入力</li><li>確認</li><li>完了</li></ol>
+      <form id="cf" novalidate>
+        <div class="fld"><label for="c-kind">ご用件<span class="req">必須</span></label>
+          <select id="c-kind" required aria-describedby="e-kind"><option value="">選んでください</option><option>店舗・ご予約について</option><option>メニュー・アレルギーについて</option><option>ご意見・ご感想</option><option>採用について</option><option>お取引について</option><option>その他</option></select>
+          <p class="err" id="e-kind"></p></div>
+        <div class="fld"><label for="c-mail">メールアドレス<span class="req">必須</span></label>
+          <input id="c-mail" type="email" autocomplete="email" inputmode="email" placeholder="例：taro@example.com" required aria-describedby="e-mail">
+          <p class="err" id="e-mail"></p></div>
+        <div class="fld"><label for="c-body">お問い合わせ内容<span class="req">必須</span></label>
+          <textarea id="c-body" rows="6" maxlength="200" required aria-describedby="c-cnt e-body" placeholder="例：青葉台本店の駐車場は予約できますか。"></textarea>
+          <div class="cntr" id="c-cnt" aria-live="polite"><span id="c-n">0</span> / 200文字</div>
+          <p class="err" id="e-body"></p></div>
+        <button class="btn fill" type="submit">入力内容を確認する</button>
+      </form>
+      <div id="cconf" hidden>
+        <h2 style="font-size:24px;margin-bottom:16px">この内容でよろしいですか</h2>
+        <dl class="conf"><dt>ご用件</dt><dd id="v-kind"></dd><dt>メールアドレス</dt><dd id="v-mail"></dd><dt>お問い合わせ内容</dt><dd id="v-body"></dd></dl>
+        <div class="btns" style="margin-top:0"><button class="btn fill" type="button" id="csend">送信する</button><button class="btn" type="button" id="cback">入力に戻る</button></div>
+      </div>
+      <div id="cdone" hidden>
+        <h2 style="font-size:24px;margin-bottom:12px">お問い合わせを受け付けました</h2>
+        <p style="margin:0 0 8px">このサイトは授業課題のため、入力内容は実際には送信も保存もされていません。</p>
+        <div class="btns"><button class="btn fill" type="button" id="cnew">新しく入力する</button><a class="btn" href="#top">トップへ戻る</a></div>
+      </div>
+    </div>
+    <aside class="aside">
+      <h3>お問い合わせの前に</h3>
+      <p>営業時間や駐車場、期間限定メニューの提供店舗は、<a href="#faq">よくある質問</a>と<a href="#info">店舗情報</a>でもご確認いただけます。</p>
+      <h3>お返事について</h3>
+      <p>3営業日以内に、入力されたメールアドレスへご返信します。当日のご予約は各店舗へ直接ご連絡ください。</p>
+    </aside>
+  </div>
+</section>
+</div>
 </main>
 
 <footer class="band">
   <div class="wrap">
     <div class="fg">
-      <div><b style="font-size:24px;font-weight:900">焼肉クイーン</b><p style="margin:8px 0 0">本社：青葉台<br>横浜工場<br>店舗数：20</p></div>
+      <div><img class="flogo" src="assets/logo-sumi-web.png" width="800" height="213" alt="焼肉クイーン YAKINIKU QUEEN"><p style="margin:14px 0 0">本社：青葉台<br>横浜工場<br>店舗数：20</p></div>
       <ul><li><a href="#menu">メニュー</a></li><li><a href="#limited">期間限定メニュー</a></li></ul>
       <ul><li><a href="#stores">店舗一覧</a></li><li><a href="#info">店舗情報（地図）</a></li><li><a href="#hours">営業時間</a></li></ul>
-      <ul><li><a href="#company">会社概要</a></li><li><a href="#philosophy">企業理念</a></li><li><a href="#partners">お取引先様へ</a></li><li><a href="#recruit">採用情報</a></li></ul>
+      <ul><li><a href="#company">会社概要</a></li><li><a href="#philosophy">企業理念</a></li><li><a href="#partners">お取引先様へ</a></li><li><a href="#newgrad">新卒採用情報</a></li><li><a href="#career">中途採用情報</a></li><li><a href="#faq">よくある質問</a></li><li><a href="#contact">お問い合わせ</a></li></ul>
     </div>
     <div class="fine"><span>授業課題として制作した架空の企業サイトです。</span><span>© 2026 焼肉クイーン</span></div>
   </div>
@@ -601,7 +777,93 @@ const stHTML=o=>`<span class="st ${o.k}"><span class="dot"></span>${o.t}</span>`
 /* ---- top ---- */
 const on=LIM.filter(l=>limStatus(l).k==='now'),next=LIM.filter(l=>limStatus(l).k==='soon').sort((a,b)=>pd(a.s)-pd(b.s))[0];
 $('#todayTxt').textContent=on.length?`${md(day0())} 提供中の期間限定：${on.map(l=>l.n).join('、')}`:next?`次の期間限定：${next.n}（${md(pd(next.s))}から）`:'現在、期間限定メニューはありません';
-$('#topLim').innerHTML=LIM.map(l=>{const s=limStatus(l),d=pd(l.s);return `<a class="lc${s.k==='now'?' now':''}" href="#limited"><span class="d">${d.getMonth()+1}.${d.getDate()}<small>から</small></span><h3>${l.n}</h3><span class="pr" style="font-size:17px;text-align:left;display:block">${yen(l.p)}<small>税込</small></span>${stHTML(s)}</a>`}).join('');
+/* ---- carousel ---- */
+const nikuDay=()=>{const t=day0();for(let k=0;k<24;k++){const d=new Date(t.getFullYear(),t.getMonth()+k,29);if(d.getDate()===29&&d>=t)return d}return t};
+const ART={suki:['ros','ros'],tan:['tan','tan'],mori:['kal','ros','tan','har'],yuzu:['har','har']};
+const POS={1:[[200,150,-12,1.3]],2:[[165,122,-15,1]],3:[[150,110,-15,.9],[262,132,12,.9],[200,208,-4,.9]],4:[[142,108,-15,.8],[262,112,12,.8],[150,200,8,.8],[264,202,-10,.8]]};
+POS[2].push([245,190,10,1]);
+const art=list=>`<svg class="art" viewBox="0 0 400 300" aria-hidden="true"><circle cx="206" cy="158" r="140" fill="#000" opacity=".25"/><circle cx="200" cy="150" r="140" fill="url(#stl)"/><circle cx="200" cy="150" r="128" fill="#110d0d"/><circle cx="200" cy="150" r="120" fill="url(#em)"/><circle cx="200" cy="150" r="120" fill="url(#net)"/>${list.map((k,i)=>{const[x,y,r,sc]=POS[list.length][i];return `<use href="#${k}" transform="translate(${x} ${y}) rotate(${r}) scale(${sc})"/>`}).join('')}</svg>`;
+const nd=nikuDay();
+const SLIDES=[...LIM.map(l=>({st:stHTML(limStatus(l)),h:l.n,d:`${l.d} ${md(pd(l.s))}から${md(pd(l.e))}まで。`,p:l.p,href:'#limited',b:'提供店舗を見る',a:ART[l.id]})),
+{st:'<span class="st now"><span class="dot"></span>毎月のイベント</span>',h:'毎月29日は「肉の日」',d:`次回は${md(nd)}。カルビ・ロース・ハラミの「肉の日盛り」を全店で用意します。`,p:2900,href:'#info',b:'近くの店舗を探す',a:['kal','ros','har']},
+{st:'<span class="st"><span class="dot"></span>定番メニュー</span>',h:'上タン塩',d:'厚めに切った上タンに、たっぷりのねぎ塩をのせて。',p:1880,href:'#grand',b:'メニューを見る',a:['tan']},
+{st:'<span class="st"><span class="dot"></span>数量限定</span>',h:'特選和牛カルビ',d:'黒毛和牛の三角バラ。その日に切り出した分だけのご用意です。',p:2380,href:'#grand',b:'メニューを見る',a:['kal','kal']}];
+const CLS=['','k','s'];
+const track=$('#track');
+track.innerHTML=SLIDES.map((x,i)=>`<article class="sl ${CLS[i%3]}" role="group" aria-roledescription="slide" aria-label="${i+1} / ${SLIDES.length}：${x.h}"><div>${x.st}<h3>${x.h}</h3><p>${x.d}</p><span class="pr">${yen(x.p)}<small>税込</small></span><a class="btn${i%3===2?'':' '}" href="${x.href}">${x.b}</a></div>${art(x.a)}</article>`).join('');
+$('#dots').innerHTML=SLIDES.map((x,i)=>`<button type="button" data-k="${i}" aria-label="${i+1}枚目：${x.h}"></button>`).join('');
+const sls=()=>[...track.children];
+const curSlide=()=>{const a=sls();const w=a.length>1?a[1].offsetLeft-a[0].offsetLeft:1;return Math.max(0,Math.min(a.length-1,Math.round(track.scrollLeft/w)))};
+const goSlide=i=>{const a=sls(),n=a.length;i=(i+n)%n;track.scrollTo({left:a[i].offsetLeft-a[0].offsetLeft})};
+const markDots=()=>{const c=curSlide();$$('#dots button').forEach((b,i)=>{if(i===c)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')})};
+let dotRaf=0;track.addEventListener('scroll',()=>{cancelAnimationFrame(dotRaf);dotRaf=requestAnimationFrame(markDots)});
+$('#cprev').addEventListener('click',()=>goSlide(curSlide()-1));
+$('#cnext').addEventListener('click',()=>goSlide(curSlide()+1));
+$('#dots').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b)goSlide(+b.dataset.k)});
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();goSlide(curSlide()+1)}if(e.key==='ArrowLeft'){e.preventDefault();goSlide(curSlide()-1)}});
+let hold=false;const carEl=$('.car');
+carEl.addEventListener('pointerenter',()=>hold=true);carEl.addEventListener('pointerleave',()=>hold=false);
+carEl.addEventListener('focusin',()=>hold=true);carEl.addEventListener('focusout',()=>hold=false);
+const still=matchMedia('(prefers-reduced-motion: reduce)');
+setInterval(()=>{if(!hold&&!still.matches&&cur==='top'&&!document.hidden)goSlide(curSlide()+1)},6000);
+markDots();
+
+/* ---- fade-in from the left ---- */
+const rvs=$$('.rv');
+if('IntersectionObserver' in window){const rio=new IntersectionObserver(es=>{for(const e of es)e.target.classList.toggle('in',e.isIntersecting)},{threshold:.2,rootMargin:'0px 0px -8% 0px'});rvs.forEach(el=>rio.observe(el))}else rvs.forEach(el=>el.classList.add('in'));
+
+/* ---- mega menu ---- */
+const hdr=$('#hdr');
+const closeAll=()=>{for(const m of $$('.mi.open')){m.classList.remove('open');m.querySelector('.mt').setAttribute('aria-expanded','false')}};
+const closeMob=()=>{hdr.classList.remove('open');$('#mbtn').setAttribute('aria-expanded','false')};
+for(const b of $$('.mi>.mt'))b.addEventListener('click',()=>{const mi=b.parentElement,o=!mi.classList.contains('open');closeAll();if(o){mi.classList.add('open');b.setAttribute('aria-expanded','true')}});
+$('#mbtn').addEventListener('click',()=>{const o=!hdr.classList.contains('open');hdr.classList.toggle('open',o);$('#mbtn').setAttribute('aria-expanded',String(o));if(!o)closeAll()});
+$('#mnav').addEventListener('click',e=>{if(e.target.closest('a')){closeAll();closeMob()}});
+document.addEventListener('click',e=>{if(!e.target.closest('#hdr')){closeAll();closeMob()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const o=$('.mi.open>.mt');closeAll();if(o)o.focus()}});
+
+/* ---- FAQ ---- */
+const FCATS=['すべて','お店・ご予約','メニュー','お支払い','採用','お取引'];
+const FAQ=[
+['お店・ご予約','予約はできますか。','各店舗へのお電話、またはご来店時に承ります。当日の空き状況も店舗へお問い合わせください。'],
+['お店・ご予約','子ども連れでも大丈夫ですか。','はい。全店にキッズチェアと取り皿・フォークを用意しています。個室のある店舗は<a href="#info">店舗情報</a>で確認できます。'],
+['お店・ご予約','駐車場はありますか。','郊外の店舗を中心に7店舗にあります。台数は<a href="#info">店舗情報</a>の各店舗ページでご確認ください。'],
+['お店・ご予約','営業時間とラストオーダーを知りたいです。','<a href="#hours">営業時間</a>のページに全店の平日・土日祝の時間を載せています。ラストオーダーは閉店の30分前です。'],
+['お店・ご予約','たばこは吸えますか。','全店、全席禁煙です。'],
+['メニュー','期間限定メニューはどの店舗で食べられますか。','商品ごとに提供店舗が異なります。<a href="#stores">店舗一覧の対応表</a>で、提供している店舗を確認できます。'],
+['メニュー','アレルギーの情報はありますか。','特定原材料8品目（えび・かに・くるみ・小麦・そば・卵・乳・落花生）の使用状況を、各店舗の一覧表でご案内しています。ご注文の前にスタッフへお声がけください。'],
+['メニュー','食べ放題はありますか。','焼肉クイーンは単品でのご注文のみです。一皿ずつ、その日に切り出した肉をお出ししています。'],
+['メニュー','持ち帰りはできますか。','現在、持ち帰りは行っていません。'],
+['お支払い','使える支払い方法を教えてください。','現金のほか、クレジットカード、交通系IC、QRコード決済が全店で使えます。'],
+['お支払い','領収書はもらえますか。','はい。お会計の際にお申し付けください。'],
+['採用','飲食店で働いた経験がなくても応募できますか。','はい。入社後は店舗での研修で、接客と焼き方の基本から覚えていただきます。詳しくは<a href="#recruit">採用情報</a>をご覧ください。'],
+['採用','新卒と中途の違いを教えてください。','新卒は2028年3月卒業見込みの方が対象で、<a href="#newgrad">新卒採用情報</a>に募集要項があります。経験者の方は<a href="#career">中途採用情報</a>をご覧ください。'],
+['お取引','新しく取引をお願いしたいです。','購買部の窓口へメールでご連絡ください。窓口は<a href="#partners">お取引先様へ</a>のページにあります。'],
+['お取引','納品の時間を教えてください。','横浜工場で6:00〜10:00に受け付けています（日曜・年始を除く）。']
+];
+let fcat='すべて';
+$('#fcats').innerHTML=FCATS.map(c=>`<button class="chip" type="button" data-c="${c}" aria-pressed="${c===fcat}">${c}</button>`).join('');
+const renderFaq=()=>{$('#faqList').innerHTML=FAQ.filter(f=>fcat==='すべて'||f[0]===fcat).map(([c,q,a])=>`<details name="faq"><summary>${q}</summary><div class="ans"><p>${a}</p></div></details>`).join('')};
+$('#fcats').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;fcat=b.dataset.c;for(const x of $$('#fcats .chip'))x.setAttribute('aria-pressed',x===b);renderFaq()});
+renderFaq();
+
+/* ---- contact form (not actually sent) ---- */
+const cf=$('#cf'),ck=$('#c-kind'),cm=$('#c-mail'),cb=$('#c-body');
+const setStep=n=>{$$('#steps li').forEach((li,i)=>{if(i===n)li.setAttribute('aria-current','step');else li.removeAttribute('aria-current')});cf.hidden=n!==0;$('#cconf').hidden=n!==1;$('#cdone').hidden=n!==2};
+const count=()=>{const n=[...cb.value].length;$('#c-n').textContent=n;$('#c-cnt').classList.toggle('over',n>=190)};
+cb.addEventListener('input',count);
+const errSet=(el,id,msg)=>{$(id).textContent=msg;el.setAttribute('aria-invalid',msg?'true':'false');return !msg};
+const check=()=>{const ok1=errSet(ck,'#e-kind',ck.value?'':'ご用件を選んでください。');
+  const mv=cm.value.trim();const ok2=errSet(cm,'#e-mail',!mv?'メールアドレスを入力してください。':(cm.checkValidity()&&/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mv))?'':'メールアドレスの形を確認してください（例：taro@example.com）。');
+  const bv=cb.value.trim(),n=[...cb.value].length;const ok3=errSet(cb,'#e-body',!bv?'お問い合わせ内容を入力してください。':n>200?`200文字以内にしてください（今は${n}文字）。`:'');
+  return ok1&&ok2&&ok3};
+cf.addEventListener('submit',e=>{e.preventDefault();if(!check()){const f=cf.querySelector('[aria-invalid=true]');if(f)f.focus();return}
+  $('#v-kind').textContent=ck.value;$('#v-mail').textContent=cm.value.trim();$('#v-body').textContent=cb.value;setStep(1);$('#steps').scrollIntoView({block:'start'})});
+for(const el of [ck,cm,cb])el.addEventListener('change',()=>{if(el.getAttribute('aria-invalid')==='true')check()});
+$('#cback').addEventListener('click',()=>{setStep(0);cb.focus()});
+$('#csend').addEventListener('click',()=>{setStep(2);$('#steps').scrollIntoView({block:'start'})});
+$('#cnew').addEventListener('click',()=>{cf.reset();count();for(const el of [ck,cm,cb])el.removeAttribute('aria-invalid');$$('.err').forEach(x=>x.textContent='');setStep(0)});
+count();
 
 /* ---- menu ---- */
 let cat='すべて';
@@ -693,7 +955,8 @@ $('#benefits').innerHTML='<h3 style="grid-column:1/-1;font-size:21px;border-top:
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;const t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='コピーしました'}catch(_){b.textContent='選択してコピーしてください'}setTimeout(()=>{b.textContent=t},2000)});
 
 /* ---- router ---- */
-const PAGES=['top','menu','stores','info','hours','recruit','company'];
+const PAGES=['top','menu','stores','info','hours','recruit','company','faq','contact'];
+const GROUP={menu:'menu',stores:'store',info:'store',hours:'store',company:'company',recruit:'recruit',faq:'faq',contact:'contact'};
 const SUB={grand:'menu',limited:'menu',newgrad:'recruit',career:'recruit',parttime:'recruit',salary:'recruit',benefits:'recruit',entry:'recruit',overview:'company',philosophy:'company',partners:'company'};
 let cur='';
 const route=()=>{
@@ -704,7 +967,8 @@ const route=()=>{
   else if(!PAGES.includes(h))p='top';
   const changed=p!==cur;cur=p;
   for(const s of $$('.page'))s.classList.toggle('on',s.dataset.p===p);
-  for(const a of $$('.links a')){if(a.dataset.p===p)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
+  for(const a of $$('.mnav .mt')){if(a.dataset.g===GROUP[p])a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
+  closeAll();closeMob();
   if(shop)sel=shop.i;
   if(p==='hours')renderHours();
   if(p==='info'){renderDetail();drawMap()}
